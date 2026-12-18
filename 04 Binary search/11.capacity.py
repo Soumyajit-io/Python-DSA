@@ -40,6 +40,20 @@ class Solution(object):
                 summ=0
                 idx-=1
         return sum(res)==sum(weights)
+    def helperSecondMethod(self,weights,days,c):
+        m =c
+        summ = 0
+        count = 0
+        for i in range(len(weights)):
+            if m>=weights[i]:
+                m-=weights[i]
+            else:
+                count+=1
+                m = c
+                m-=weights[i]
+        if count>days : return False
+        else: return True
+
 
 
     def shipWithinDays(self, weights, days):

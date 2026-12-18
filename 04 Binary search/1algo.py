@@ -1,4 +1,4 @@
-nums= [1,4,9,10,56]
+nums= [1]
 target = 10
 lo = 0
 hi= len(nums)-1

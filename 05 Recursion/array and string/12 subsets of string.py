@@ -1,4 +1,5 @@
 def subsets(res , strr):
+    print("i am called",res,strr)
     if strr=="":
         print(res)
         return

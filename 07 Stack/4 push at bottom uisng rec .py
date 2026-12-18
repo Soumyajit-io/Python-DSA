@@ -1,12 +1,13 @@
-def pushhh(st,v,i):
-    if len(st)==i:
+def pushhh(st,v):
+    if len(st)==0:
         st.append(v)
         return
     x=st.pop()
-    pushhh(st,8,i)
+    pushhh(st,v)
     st.append(x)
 l = [10,20,30,40,50]
-i = 2
+i = 0
 ele = 99
-pushhh(l,ele,i)
+print(l)
+pushhh(l,ele)
 print(l)

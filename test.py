@@ -1,17 +1,29 @@
-def prevSmaller(arr):
-		# code here
-        n=len(arr)
-        st=[]
-        nge=[0]*n
-        nge[0]=-1
-        st.append(arr[0])
-        for i in range(1,n):
-            while(len(st)>0 and st[-1]<=arr[i]): 
-                st.pop()
-            if len(st)==0: 
-                nge[i] = -1
-            else:
-                nge[i]=st[-1]
-            st.append(arr[i])
-        return nge
-prevSmaller([1, 6, 2])
+def display(t):
+    if t==None: return 
+    print(t.val)
+    display(t.left)
+    display(t.right)
+class TreeNode:
+    def __init__(self,val):
+        self.val = val
+        self.left = None
+        self.right = None
+
+
+        #   a
+        #  / \
+        #  b   c
+        # /\   /
+        # d e f
+a = TreeNode(1)
+b = TreeNode(2)
+c = TreeNode(3)
+d = TreeNode(4)
+e = TreeNode(5)
+f = TreeNode(6)
+a.left=b
+a.right =c
+b.left = d
+b.right = e
+c.left= f  
+display(a)

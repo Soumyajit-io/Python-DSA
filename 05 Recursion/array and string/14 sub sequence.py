@@ -2,7 +2,7 @@ def subsets(nums,temp,res,idx):
     if len(nums)==idx:
         res.append(temp[:])
         return
-
+    
     subsets(nums,temp,res,idx+1)
     temp.append(nums[idx])
     subsets(nums,temp,res,idx+1)

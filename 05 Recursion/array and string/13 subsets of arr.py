@@ -1,4 +1,5 @@
 def subsets(nums,temp,res,idx):
+    print("i am called", nums,temp,res,idx)
     if len(nums)==idx:
         res.append(temp[:])
         return
@@ -8,7 +9,7 @@ def subsets(nums,temp,res,idx):
     subsets(nums,temp,res,idx+1)
     temp.pop()
 
-nums = [1,2,3,4,5]
+nums = [1,2,3]
 temp=[]
 res = []
 idx=0

@@ -1,0 +1,17 @@
+class Solution(object):
+    def isAnagram(self, s, t):
+        """
+        :type s: str
+        :type t: str
+        :rtype: bool
+        """
+        d = {}
+        for i in s:
+            d[i] = d.get(i,0)+1
+        for i in t:
+            if i not in d:
+                return False
+            d[i] = d[i]-1
+            if d[i] == 0:
+                del d[i]
+        return d=={}

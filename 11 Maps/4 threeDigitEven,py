@@ -1,0 +1,42 @@
+class Solution(object):
+    def findEvenNumbers(self, digits):
+        d = {}
+        
+        for i in digits:
+            d[i] = d.get(i, 0) + 1
+
+        ans = []
+
+        for i in range(100, 1000, 2):
+            x = i
+
+            a = x % 10
+            x //= 10
+
+            b = x % 10
+            x //= 10
+
+            c = x
+
+            if a in d:
+                d[a] -= 1
+
+                if d[a] == 0:
+                    del d[a]
+
+                if b in d:
+                    d[b] -= 1
+
+                    if d[b] == 0:
+                        del d[b]
+
+                    if c in d:
+                        ans.append(i)
+
+                    # restore b
+                    d[b] = d.get(b, 0) + 1
+
+                # restore a
+                d[a] = d.get(a, 0) + 1
+
+        return ans

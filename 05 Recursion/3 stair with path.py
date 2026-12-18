@@ -5,4 +5,4 @@ def stairpath(n):
 
     # return  stairpath(n-1)+stairpath(n-2)
 
-print(stairpath(10))
+print(stairpath(4))

@@ -1,7 +1,7 @@
 # first negative number in every window of size k
 l= [2,3,4,4,-7,-1,4,-2,6]
 
-k=2
+k=3
 res = []
 i ,j = 1, k
 n = len(l)

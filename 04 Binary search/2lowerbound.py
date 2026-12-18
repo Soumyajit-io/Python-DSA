@@ -13,7 +13,10 @@ while lo<=hi:
    elif nums[mid] <target:
       lo = mid +1
    else : hi = mid-1
-if flag==False : print(nums[hi]) 
+if flag==False : 
+   print(nums[hi]) 
+   print(hi) 
+   print(nums[lo]) 
 
 
 
